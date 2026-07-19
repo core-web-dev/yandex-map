@@ -1,0 +1,13 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.fixAll.oxc": "explicit"
+  },
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "editor.formatOnSave": true,
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact", "vue"],
+  "files.eol": "\n",
+  "oxc.fmt.configPath": ".oxfmtrc.json",
+  "stylelint.validate": ["css", "vue"],
+  "typescript.tsdk": "node_modules/typescript/lib"
+}

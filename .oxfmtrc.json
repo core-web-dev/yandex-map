@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "ignorePatterns": [
+    ".data/**",
+    ".nuxt/**",
+    ".nitro/**",
+    ".output/**",
+    "coverage/**",
+    "dist/**",
+    "node_modules/**",
+    "playwright-report/**",
+    "test-results/**"
+  ],
+  "printWidth": 100,
+  "semi": true,
+  "singleQuote": true,
+  "sortImports": {
+    "internalPattern": ["~/", "@/", "#"],
+    "newlinesBetween": true,
+    "sortSideEffects": false
+  },
+  "sortPackageJson": {
+    "sortScripts": false
+  },
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "useTabs": false
+}

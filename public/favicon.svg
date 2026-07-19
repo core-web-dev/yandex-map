@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Map pin">
+  <rect width="64" height="64" rx="16" fill="#10213c" />
+  <path
+    fill="#ffffff"
+    d="M32 10c-10.5 0-19 8.5-19 19 0 14.25 19 25 19 25s19-10.75 19-25c0-10.5-8.5-19-19-19Zm0 26.5a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"
+  />
+</svg>
