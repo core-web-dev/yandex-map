@@ -8,22 +8,36 @@ updates:
       day: monday
       time: '05:00'
       timezone: Europe/Moscow
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 5
     versioning-strategy: increase
+    cooldown:
+      default-days: 1
+      semver-major-days: 7
+      semver-minor-days: 3
+      semver-patch-days: 1
     groups:
       oxc:
         patterns:
           - eslint-plugin-oxlint
           - oxfmt
           - oxlint
+        update-types:
+          - minor
+          - patch
       vitest:
         patterns:
           - '@vitest/*'
           - vitest
+        update-types:
+          - minor
+          - patch
       playwright:
         patterns:
           - '@axe-core/playwright'
           - '@playwright/test'
+        update-types:
+          - minor
+          - patch
 
   - package-ecosystem: github-actions
     directory: /
@@ -32,4 +46,6 @@ updates:
       day: monday
       time: '05:30'
       timezone: Europe/Moscow
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 3
+    cooldown:
+      default-days: 1
